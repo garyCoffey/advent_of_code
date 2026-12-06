@@ -1,11 +1,11 @@
 # frozen_string_literal: true
 
-require './advent/day3/runner'
+require_relative 'runner'
 
 describe 'RuckSack' do
   context '#result' do
     before do
-      allow_any_instance_of(RuckSack).to receive(:file_path).and_return('./advent/day3/data/test_input.txt')
+      allow_any_instance_of(RuckSack).to receive(:file_path).and_return('./advent/2022/day03/data/test_input.txt')
     end
 
     context 'part 1' do

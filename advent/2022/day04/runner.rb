@@ -1,16 +1,15 @@
 # frozen_string_literal: true
 
 require './advent/utils'
-require 'set'
 
 # CleaningSections runs code for advent day3
 class CleaningSections
-  DATAFILEPATH = './advent/day4/data/input.txt'
+  DATAFILEPATH = './advent/2022/day04/data/input.txt'
 
   include UTILILITIES
 
-  def initialize
-    @data = clean_data(data: get_data(file_path: DATAFILEPATH))
+  def initialize(input_path: nil)
+    @data = clean_data(data: get_data(file_path: input_path || DATAFILEPATH))
   end
 
   private
@@ -28,7 +27,7 @@ class CleaningSections
   end
 
   def overlap?(cleaning_sections:)
-    (cleaning_sections[0] & cleaning_sections[1]).length.positive?
+    cleaning_sections[0].intersect?(cleaning_sections[1])
   end
 
   def count_sections(part:)
