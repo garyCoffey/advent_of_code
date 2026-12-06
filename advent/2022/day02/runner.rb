@@ -24,6 +24,10 @@ class Day2
     }
   }.freeze
 
+  def initialize(input_path: nil)
+    @input_path = input_path
+  end
+
   def result
     "Part1: #{part1_result} \nPart2: #{part2_result}"
   end
@@ -89,7 +93,7 @@ class Day2
   end
 
   def file_path
-    './advent/day2/data/data.txt'
+    @input_path || './advent/2022/day02/data/data.txt'
   end
 
   def game_result(version:)

@@ -2,6 +2,10 @@
 
 # RuckSack runs code for advent day3
 class RuckSack
+  def initialize(input_path: nil)
+    @input_path = input_path
+  end
+
   def result
     "#{print_part1} \n#{print_part2}"
   end
@@ -25,7 +29,7 @@ class RuckSack
   end
 
   def file_path
-    './advent/day3/data/input.txt'
+    @input_path || './advent/2022/day03/data/input.txt'
   end
 
   def find_item_score(item:)

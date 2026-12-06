@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require './advent/day1/runner'
+require_relative 'runner'
 
 describe 'Day1' do
   context '#result' do
@@ -13,7 +13,7 @@ describe 'Day1' do
 
       context 'calories should be 24000' do
         before do
-          allow_any_instance_of(Day1).to receive(:file_path).and_return('./advent/day1/data/test.txt')
+          allow_any_instance_of(Day1).to receive(:file_path).and_return('./advent/2022/day01/data/test.txt')
         end
 
         let(:calories) { result.split.last }

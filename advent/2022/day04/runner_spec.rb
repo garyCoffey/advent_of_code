@@ -1,11 +1,11 @@
 # frozen_string_literal: true
 
-require './advent/day4/runner'
+require_relative 'runner'
 
 describe 'CleaningSections' do
   context '#result' do
     before do
-      stub_const('CleaningSections::DATAFILEPATH', './advent/day4/data/test_input.txt')
+      stub_const('CleaningSections::DATAFILEPATH', './advent/2022/day04/data/test_input.txt')
     end
 
     let(:result) { CleaningSections.new.result.split("\n") }

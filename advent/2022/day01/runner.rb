@@ -2,6 +2,10 @@
 
 # Day1 runs code for advent day1
 class Day1
+  def initialize(input_path: nil)
+    @input_path = input_path
+  end
+
   def result
     [
       "The most calories being carried by an elf is: #{most_calories_being_carried_n_elves(n_elves: 1)}",
@@ -12,7 +16,7 @@ class Day1
   private
 
   def file_path
-    './advent/day1/data/data.txt'
+    @input_path || './advent/2022/day01/data/data.txt'
   end
 
   def new_elf?(line:)
